@@ -366,7 +366,7 @@ Built solo in Unreal Engine 5 with C++ for the systems, characters, worlds, and 
         'Gritty farm-life simulator in Unreal Engine 5 about clearing overgrown land, building plots, and raising crops and animals.',
         'Animal Farm is a gritty farm-life simulator about taking over rundown, overgrown land and turning it into a working, mostly self-running farm. You clear tiles to produce building materials, place variable-size farmland plots and animal pens alongside fixed-size buildings such as warehouses, barns, feed troughs, and sprinklers, then buy seeds and baby animals, water and feed them so they grow, and sell what they become to pay for the next round of land and buildings. There is no combat and no failure state: growth simply pauses until a crop or animal is cared for, and the farm itself tells the story as it changes from overgrown to tidy.
 
-Built by a team of three in Unreal Engine 5, with GitHub for version control and shared project files. I own the items and inventory systems for seeds, animal crates, tools, and building materials, the inventory HUD and warehouse storage, buying and selling, and the shop and build mode UI. I also own the menu system, covering the main menu, new and load game, settings, and pause menu, plus the sound effects. My teammates build the tile system, placement, buildings, day and night cycle, crop and animal growth, saving and loading, and the player controller and NPCs. The game is still in pre-production, and the screenshots are concept art for the clearing, growth, building, and shop loops.',
+Built by a team of three in Unreal Engine 5 and C++, with GitHub pull requests and Git LFS for shared assets. I built the items and inventory, a price-driven item catalog, the hotbar and starting kit, storage, the General Store for buying and selling, and build mode with plot sizing on the tile grid. I also built the top-down player and tools, sheep and animal pens, crop growth, need indicators, the shopkeeper NPC, farmhands that walk a navmesh to tend crops and animals, and progression that unlocks building blueprints as land is cleared and money earned. On the interface side I made the main menu, save slots, pause and settings menus, the first-day guide, sound effects, and the parchment-and-wood UI style. My teammates built the tile grid, landscape, plot placement, and saving and loading. The game is now a playable demo, and the screenshots come from it.',
         'academic',
         'game',
         'Gameplay & UI Developer',
@@ -376,8 +376,8 @@ Built by a team of three in Unreal Engine 5, with GitHub for version control and
         'https://github.com/JosephDriedger/Animal-Farm',
         NULL,
         NULL,
-        '/images/projects/animal-farm/01-farm-overview.webp',
-        '/images/projects/animal-farm/01-farm-overview-thumb.webp',
+        '/images/projects/animal-farm/02-starter-farm.webp',
+        '/images/projects/animal-farm/02-starter-farm-thumb.webp',
         FALSE,
         16
     ),
@@ -523,7 +523,8 @@ VALUES
     (16, 'Python', 4),
     -- 17: Animal Farm
     (17, 'Unreal Engine', 1),
-    (17, 'Git', 2),
+    (17, 'C++', 2),
+    (17, 'Git', 3),
     -- 18: Barbershop Learning Tracks Generator
     (18, 'Python', 1),
     (18, 'PySide6', 2),
@@ -630,12 +631,12 @@ VALUES
     (16, 'image', 'Concept Art: The Cathedral of Silence and Its Frozen Angels', '/images/projects/dawn-beyond-death/05-cathedral-of-silence.webp', '/images/projects/dawn-beyond-death/05-cathedral-of-silence-thumb.webp', 5),
     (16, 'image', 'Concept Art: Veilwood, Mercy in the Bioluminescent Dark', '/images/projects/dawn-beyond-death/06-veilwood.webp', '/images/projects/dawn-beyond-death/06-veilwood-thumb.webp', 6),
     (16, 'image', 'Concept Art: The Breaking Dawn, the Last Terrace', '/images/projects/dawn-beyond-death/07-breaking-dawn.webp', '/images/projects/dawn-beyond-death/07-breaking-dawn-thumb.webp', 7),
-    (17, 'image', 'Concept Art: The Farm at Midday, Overgrown Land, Plots, a Pen, a Barn, and a Shop Stall', '/images/projects/animal-farm/01-farm-overview.webp', '/images/projects/animal-farm/01-farm-overview-thumb.webp', 1),
-    (17, 'image', 'Concept Art: From Overgrown to Farm, Clear a Tile, Collect Materials, Place a Plot', '/images/projects/animal-farm/02-clearing-land.webp', '/images/projects/animal-farm/02-clearing-land-thumb.webp', 2),
-    (17, 'image', 'Concept Art: Growth Stages for Crops and Animals with Need Indicators', '/images/projects/animal-farm/03-growth-stages.webp', '/images/projects/animal-farm/03-growth-stages-thumb.webp', 3),
-    (17, 'image', 'Concept Art: Build Mode, Barn, Warehouse, Feed Trough, Sprinkler, Plots, and Pens', '/images/projects/animal-farm/04-build-mode.webp', '/images/projects/animal-farm/04-build-mode-thumb.webp', 4),
-    (17, 'image', 'Concept Art: Shop, Inventory, and Barn Storage Screens', '/images/projects/animal-farm/05-shop-inventory.webp', '/images/projects/animal-farm/05-shop-inventory-thumb.webp', 5),
-    (17, 'image', 'Concept Art: The Farm from Dawn to Night', '/images/projects/animal-farm/06-day-night.webp', '/images/projects/animal-farm/06-day-night-thumb.webp', 6),
+    (17, 'image', 'Main Menu over the Farm', '/images/projects/animal-farm/01-main-menu.webp', '/images/projects/animal-farm/01-main-menu-thumb.webp', 1),
+    (17, 'image', 'The Starter Farm, Shop Stall, Sheep Pen, First-Day Guide, and Hotbar', '/images/projects/animal-farm/02-starter-farm.webp', '/images/projects/animal-farm/02-starter-farm-thumb.webp', 2),
+    (17, 'image', 'A Farmhand Tending the Sheep Pen, with Needs Food Indicators', '/images/projects/animal-farm/03-farmhand-pen.webp', '/images/projects/animal-farm/03-farmhand-pen-thumb.webp', 3),
+    (17, 'image', 'Build Mode, Sizing an Animal Pen on the Tile Grid', '/images/projects/animal-farm/04-build-mode.webp', '/images/projects/animal-farm/04-build-mode-thumb.webp', 4),
+    (17, 'image', 'General Store, Buying Seeds, Sheep Crates, Materials, and Blueprints', '/images/projects/animal-farm/05-general-store.webp', '/images/projects/animal-farm/05-general-store-thumb.webp', 5),
+    (17, 'image', 'Inventory and Storage Side by Side', '/images/projects/animal-farm/06-inventory-storage.webp', '/images/projects/animal-farm/06-inventory-storage-thumb.webp', 6),
     (18, 'image', 'Main Window, Score Loaded, Voices Assigned to Tenor, Lead, Baritone, and Bass', '/images/projects/barbershop-tracks/01-main-window.webp', '/images/projects/barbershop-tracks/01-main-window-thumb.webp', 1),
     (18, 'image', 'Output Settings, Mix Balance, Melody-Following Full Quartet, Tune-Up Note, and Count-In', '/images/projects/barbershop-tracks/02-output-settings.webp', '/images/projects/barbershop-tracks/02-output-settings-thumb.webp', 2),
     (18, 'image', 'Lyric Review, Notes That Follow the Lead''s Words', '/images/projects/barbershop-tracks/03-lyric-review.webp', '/images/projects/barbershop-tracks/03-lyric-review-thumb.webp', 3),
